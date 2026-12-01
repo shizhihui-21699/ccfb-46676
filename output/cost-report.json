@@ -1,0 +1,162 @@
+{
+  "generatedAt": "2026-12-01T16:21:12.310282Z",
+  "costUnit": "estimated tokens (CJK char=1, other chars/4)",
+  "totals": {
+    "segments": 6,
+    "modelCalls": 8,
+    "totalUnits": 4798,
+    "retryUnits": 1929,
+    "retryBudgetPerSegment": 1200,
+    "autoRecords": 8,
+    "manualReviews": 2,
+    "budgetAbortedSegments": 1
+  },
+  "segments": [
+    {
+      "segmentId": "S001",
+      "transcript": "今天上午巡到清溪河上段，NH-0101号侧面标灯器不亮了，怀疑灯泡烧坏或者供电线路有问题，晚上过往船舶看不见标，情况比较紧急。建议尽快更换灯器并检查太阳能板和供电线路，今天天黑之前处理完。",
+      "budgetExceeded": false,
+      "totalUnits": 463,
+      "retryUnits": 0,
+      "records": 1,
+      "manualReviews": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "inputUnits": 406,
+          "outputUnits": 57,
+          "totalUnits": 463,
+          "latencyMs": 247,
+          "connectionBroken": false,
+          "budgetAborted": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "segmentId": "S002",
+      "transcript": "嗯，那个NH0102啊，标体表面油漆大面积脱落，还有几道裂纹，位置大概在K4公里附近。这个不算特别急，但是时间长了会生锈，得安排养护船过去补漆，顺便看看裂纹要不要处理。",
+      "budgetExceeded": false,
+      "totalUnits": 496,
+      "retryUnits": 0,
+      "records": 1,
+      "manualReviews": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "inputUnits": 395,
+          "outputUnits": 101,
+          "totalUnits": 496,
+          "latencyMs": 187,
+          "connectionBroken": false,
+          "budgetAborted": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "segmentId": "S003",
+      "transcript": "NH-0103这个左右通航标，最近上游来水大，水位变化快，标位好像往下游偏了有二十多米，锚链也可能松了，标体有点晃。建议复测标位，重新抛锚固定，同时检查锚链磨损情况。",
+      "budgetExceeded": false,
+      "totalUnits": 1147,
+      "retryUnits": 705,
+      "records": 2,
+      "manualReviews": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "inputUnits": 395,
+          "outputUnits": 47,
+          "totalUnits": 442,
+          "latencyMs": 127,
+          "connectionBroken": true,
+          "budgetAborted": false,
+          "error": "IOException: closed"
+        },
+        {
+          "attempt": 2,
+          "inputUnits": 603,
+          "outputUnits": 102,
+          "totalUnits": 705,
+          "latencyMs": 232,
+          "connectionBroken": false,
+          "budgetAborted": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "segmentId": "S004",
+      "transcript": "今天巡检清溪河中段，NH-0105、NH-0106还有NH-0199三个标都有情况。NH-0105标体上缠了不少渔网和杂物；NH-0106的灯器一直闪个不停，灯质不对；NH-0199据船民反映浮体进水了，标体往下沉，要赶紧看。",
+      "budgetExceeded": false,
+      "totalUnits": 535,
+      "retryUnits": 0,
+      "records": 2,
+      "manualReviews": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "inputUnits": 398,
+          "outputUnits": 137,
+          "totalUnits": 535,
+          "latencyMs": 168,
+          "connectionBroken": false,
+          "budgetAborted": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "segmentId": "S005",
+      "transcript": "下段的NH0108和NH-0109两个标，太阳能板都被岸边飘来的东西挡住了，充电不行，晚上灯的亮度不够，一起安排人清理太阳能板、检查充电线路。对了NH-0108我再确认一下，就是清溪河8号标，同样是太阳能供电的问题，一并处理。",
+      "budgetExceeded": false,
+      "totalUnits": 509,
+      "retryUnits": 0,
+      "records": 2,
+      "manualReviews": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "inputUnits": 414,
+          "outputUnits": 95,
+          "totalUnits": 509,
+          "latencyMs": 69,
+          "connectionBroken": false,
+          "budgetAborted": false,
+          "error": null
+        }
+      ]
+    },
+    {
+      "segmentId": "S006",
+      "transcript": "NH-0110这个10号标，前天夜里可能被过往船撞了一下，现在标体歪得厉害，顶上的雷达反射器好像也掉了，随时可能继续移位，位置在K19+900附近，这个很危险，必须马上安排现场核查和抢修。",
+      "budgetExceeded": true,
+      "totalUnits": 1648,
+      "retryUnits": 1224,
+      "records": 0,
+      "manualReviews": 1,
+      "attempts": [
+        {
+          "attempt": 1,
+          "inputUnits": 399,
+          "outputUnits": 25,
+          "totalUnits": 424,
+          "latencyMs": 100,
+          "connectionBroken": true,
+          "budgetAborted": false,
+          "error": "IOException: closed"
+        },
+        {
+          "attempt": 2,
+          "inputUnits": 587,
+          "outputUnits": 637,
+          "totalUnits": 1224,
+          "latencyMs": 198,
+          "connectionBroken": false,
+          "budgetAborted": true,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

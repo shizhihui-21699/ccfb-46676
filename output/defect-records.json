@@ -1,0 +1,138 @@
+[
+  {
+    "recordId": "R-S001-01",
+    "segmentId": "S001",
+    "buoyId": "NH-0101",
+    "buoyName": "清溪河1号灯标",
+    "riverSection": "清溪河上段",
+    "mileage": "K3+200",
+    "category": "灯器故障",
+    "severity": "严重",
+    "suggestion": "尽快更换灯器并检查太阳能板与供电线路，今日天黑前完成",
+    "sourceAttempt": 1,
+    "repairNotes": []
+  },
+  {
+    "recordId": "R-S002-01",
+    "segmentId": "S002",
+    "buoyId": "NH-0102",
+    "buoyName": "清溪河2号灯标",
+    "riverSection": "清溪河上段",
+    "mileage": "K4+100",
+    "category": "涂装褪色",
+    "severity": "较重",
+    "suggestion": "安排养护船现场补漆，并检查标体裂纹与锈蚀情况，必要时更换标体",
+    "sourceAttempt": 1,
+    "repairNotes": [
+      "字段名写错/别名「编号」→ 标准字段「航标编号」",
+      "字段名写错/别名「缺陷类型」→ 标准字段「缺陷类别」",
+      "字段名写错/别名「等级」→ 标准字段「严重程度」",
+      "字段名写错/别名「处理办法」→ 标准字段「建议处置」",
+      "航标编号格式规范化：「NH0102」→「NH-0102」",
+      "缺陷类别归一：「标体漆面脱落伴裂纹」→ 受控词表「涂装褪色」"
+    ]
+  },
+  {
+    "recordId": "R-S003-01",
+    "segmentId": "S003",
+    "buoyId": "NH-0103",
+    "buoyName": "清溪河3号灯标",
+    "riverSection": "清溪河上段",
+    "mileage": "K5+600",
+    "category": "标位移位",
+    "severity": "较重",
+    "suggestion": "复测标位，重新抛锚固定至原标位",
+    "sourceAttempt": 2,
+    "repairNotes": [
+      "模型流在 JSON 对象闭合前中断，从残片正则抢救字段，末字段可能不完整"
+    ]
+  },
+  {
+    "recordId": "R-S003-02",
+    "segmentId": "S003",
+    "buoyId": "NH-0103",
+    "buoyName": "清溪河3号灯标",
+    "riverSection": "清溪河上段",
+    "mileage": "K5+600",
+    "category": "锚链系泊故障",
+    "severity": "一般",
+    "suggestion": "检查锚链磨损与松动情况，必要时更换锚链并重新收紧",
+    "sourceAttempt": 2,
+    "repairNotes": []
+  },
+  {
+    "recordId": "R-S004-01",
+    "segmentId": "S004",
+    "buoyId": "NH-0105",
+    "buoyName": "清溪河5号灯标",
+    "riverSection": "清溪河中段",
+    "mileage": "K9+700",
+    "category": "杂物缠绕",
+    "severity": "一般",
+    "suggestion": "现场清除标体缠绕的渔网和杂物",
+    "sourceAttempt": 1,
+    "repairNotes": []
+  },
+  {
+    "recordId": "R-S004-02",
+    "segmentId": "S004",
+    "buoyId": "NH-0106",
+    "buoyName": "清溪河6号灯标",
+    "riverSection": "清溪河中段",
+    "mileage": "K11+200",
+    "category": "灯器故障",
+    "severity": "较重",
+    "suggestion": "更换闪光灯泡并校正灯质，检查灯器电路",
+    "sourceAttempt": 1,
+    "repairNotes": [
+      "字段名写错/别名「标号」→ 标准字段「航标编号」",
+      "字段名写错/别名「缺陷类型」→ 标准字段「缺陷类别」",
+      "字段名写错/别名「等级」→ 标准字段「严重程度」",
+      "字段名写错/别名「处理建议」→ 标准字段「建议处置」"
+    ]
+  },
+  {
+    "recordId": "R-S005-01",
+    "segmentId": "S005",
+    "buoyId": "NH-0108",
+    "buoyName": "清溪河8号灯标",
+    "riverSection": "清溪河下段",
+    "mileage": "K15+800",
+    "category": "供电故障",
+    "severity": "较重",
+    "suggestion": "清理太阳能板遮挡物，检查并修复充电线路",
+    "sourceAttempt": 1,
+    "repairNotes": [
+      "字段名写错/别名「buoy_id」→ 标准字段「航标编号」",
+      "字段名写错/别名「category」→ 标准字段「缺陷类别」",
+      "字段名写错/别名「severity」→ 标准字段「严重程度」",
+      "字段名写错/别名「action」→ 标准字段「建议处置」",
+      "航标编号格式规范化：「NH0108」→「NH-0108」",
+      "一个航标字段中出现 2 个编号，将拆分为多条记录：NH-0108、NH-0109",
+      "严重程度归一：「medium」→「较重」",
+      "缺陷类别归一：「太阳能供电故障」→ 受控词表「供电故障」",
+      "严重程度归一：「中等」→「较重」"
+    ]
+  },
+  {
+    "recordId": "R-S005-02",
+    "segmentId": "S005",
+    "buoyId": "NH-0109",
+    "buoyName": "清溪河9号灯标",
+    "riverSection": "清溪河下段",
+    "mileage": "K17+400",
+    "category": "供电故障",
+    "severity": "较重",
+    "suggestion": "清理太阳能板遮挡物，检查并修复充电线路",
+    "sourceAttempt": 1,
+    "repairNotes": [
+      "字段名写错/别名「buoy_id」→ 标准字段「航标编号」",
+      "字段名写错/别名「category」→ 标准字段「缺陷类别」",
+      "字段名写错/别名「severity」→ 标准字段「严重程度」",
+      "字段名写错/别名「action」→ 标准字段「建议处置」",
+      "航标编号格式规范化：「NH0108」→「NH-0108」",
+      "一个航标字段中出现 2 个编号，将拆分为多条记录：NH-0108、NH-0109",
+      "严重程度归一：「medium」→「较重」"
+    ]
+  }
+]
